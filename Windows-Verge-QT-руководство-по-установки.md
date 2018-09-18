@@ -41,6 +41,8 @@ C: \ cryptowallets \  ### \
   _Может быть где угодно_
 
 2. «Каталог данных»
-Каталог данных по умолчанию в Windows расположен по адресу:
-C: \ Users \ xxYOUxx \ AppData \ Roaming \ обочины
+   _Каталог данных по умолчанию в Windows расположен по адресу:
+    C: \ Users \ xxYOUxx \ AppData \ Roaming \Verge_
+
 * Это хорошая идея сделать ярлык для этого пути внутри вашей папки QT
+![](https://github.com/romantcorp/VERGE/blob/master/p3.png)
