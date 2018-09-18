@@ -6,3 +6,4 @@
 
 Вам не нужно скачивать какие-либо предыдущие версии кошелька QT. Можно использовать эту ссылку, чтобы перейти к последней версии кошелька сразу :https://github.com/vergecurrency/VERGE/releases/latest
 
+![](https://github.com/romantcorp/VERGE/blob/master/1.png)
