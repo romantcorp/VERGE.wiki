@@ -1,5 +1,5 @@
 # Скачивания кошелька:
-## Путь:
+### Путь:
 Кошельки Verge QT находятся по ссылке  https://github.com/vergecurrency/VERGE/releases
 
 Вам не нужно скачивать исходный код.zip. В этом примере вам нужен только release_windows.zip. 
