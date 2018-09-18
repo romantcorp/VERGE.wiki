@@ -15,3 +15,4 @@ https://www.verge-blockchain.com/
 server1_QT-Wallet_v4.x_Verge-Blockchain_2018-September-15.zip.
 
 Нажмите скачать, а мы пока продолжим установку кошелька. Мы вернемся к этому позже в руководстве.
+
